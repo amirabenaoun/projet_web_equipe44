@@ -43,7 +43,7 @@ Réinitialisation du formulaire.
 
 ## 6. Membres de l'équipe
 
-Nom et prénom : AMIRA BEN AOUN , ZAYNEB HOUIMLI ET SIRINE MEFTAH
+Nom et prénom : AMIRA BEN AOUN , ZAYNEB HOUIMLI et SIRINE MEFTAH
 
 
 ## 7. Lien du projet
