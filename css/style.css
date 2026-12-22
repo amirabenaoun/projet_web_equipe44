@@ -121,3 +121,14 @@
 }
 Rédiger
 Écrire à Projet WEB
+/* Correction des champs radio et checkbox */
+.form-group input[type="radio"],
+.form-group input[type="checkbox"] {
+    width: auto;
+    margin-right: 0.4rem;
+}
+
+/* Cacher les messages qui ne doivent pas apparaître */
+.error-message[hidden] {
+    display: none;
+}
