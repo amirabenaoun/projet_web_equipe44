@@ -1,1 +1,606 @@
-/* Styles principaux de CampusConnect */
+/* =====================================
+   CAMPUSCONNECT - STYLE PRINCIPAL
+===================================== */
+
+/* 1. Variables principales */
+:root {
+    --navy: #102a43;
+    --navy-light: #243f5b;
+    --turquoise: #20c6c7;
+    --white: #ffffff;
+    --light-bg: #f4f8fb;
+    --text: #526477;
+    --shadow: 0 8px 25px rgba(16, 42, 67, 0.08);
+}
+
+/* 2. Réinitialisation */
+{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--white);
+    color: var(--navy);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+/* 3. Navigation */
+.site-header {
+    background-color: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(16, 42, 67, 0.08);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: var(--navy);
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--turquoise);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--turquoise);
+}
+
+.nav-links a:focus-visible,
+.btn:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--turquoise);
+    outline-offset: 4px;
+}
+
+/* 4. Section Hero */
+.hero {
+    min-height: 570px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(110deg, rgba(16, 42, 67, 0.96), rgba(36, 63, 91, 0.84)),
+        url("../images/campus.jpg") center/cover no-repeat;
+    color: var(--white);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-label,
+.section-label {
+    color: var(--turquoise);
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero-content > p:not(.hero-label) {
+    max-width: 600px;
+    color: #e3edf5;
+    font-size: 1.1rem;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* 5. Boutons */
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--turquoise);
+    color: var(--navy);
+}
+
+.btn-primary:hover {
+    background-color: var(--white);
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.btn-secondary:hover {
+    background-color: var(--white);
+    color: var(--navy);
+    transform: translateY(-3px);
+}
+
+/* 6. Sections générales */
+section:not(.hero) {
+    padding: 75px 7%;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+    color: var(--text);
+}
+
+/* 7. Introduction */
+.introduction {
+    background-color: var(--white);
+}
+
+.introduction .section-heading {
+    margin-bottom: 0;
+}
+
+/* 8. Clubs */
+.featured-clubs {
+    background-color: var(--light-bg);
+}
+
+.club-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.club-card {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.club-card:hover {
+    transform: translateY(-8px);
+}
+
+.club-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background-color: #e0fafa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+
+.club-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.club-card p {
+    color: var(--text);
+    margin-bottom: 20px;
+}
+
+.club-card a {
+    color: #087f83;
+    font-weight: bold;
+}
+
+.club-card a:hover {
+    color: var(--navy);
+}
+
+/* 9. Statistiques */
+.statistics {
+    background-color: var(--navy);
+    color: var(--white);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: center;
+}
+
+.stat-item h3 {
+    color: var(--turquoise);
+    font-size: 2.8rem;
+    margin-bottom: 5px;
+}
+
+.stat-item p {
+    color: #e3edf5;
+}
+
+/* 10. Événements */
+.upcoming-events {
+    background-color: var(--white);
+}
+
+.event-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.event-card {
+    padding: 28px;
+    border-radius: 14px;
+    background-color: var(--light-bg);
+    border-left: 4px solid var(--turquoise);
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.event-date {
+    color: #087f83;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.event-card h3 {
+    margin-bottom: 10px;
+}
+
+.event-card p:last-child {
+    color: var(--text);
+}
+
+.center-button {
+    text-align: center;
+    margin-top: 35px;
+}
+
+/* 11. Pourquoi rejoindre un club */
+.why-join {
+    background-color: var(--light-bg);
+}
+
+.benefits-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.benefits-grid article {
+    background-color: var(--white);
+    padding: 28px;
+    border-radius: 12px;
+    border-bottom: 4px solid var(--turquoise);
+}
+
+.benefits-grid h3 {
+    margin-bottom: 12px;
+}
+
+.benefits-grid p {
+    color: var(--text);
+}
+
+/* 12. Bannière finale */
+.join-banner {
+    background: linear-gradient(120deg, var(--navy), var(--navy-light));
+    color: var(--white);
+    text-align: center;
+}
+
+.join-banner h2 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.join-banner p {
+    color: #e3edf5;
+    margin-bottom: 25px;
+}
+
+/* 13. Footer */
+.site-footer {
+    background-color: #0b1d30;
+    color: var(--white);
+    text-align: center;
+    padding: 30px 7%;
+}
+
+.site-footer p {
+    margin: 8px 0;
+}
+
+.site-footer a {
+    color: var(--turquoise);
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+/* 14. Éléments des futures pages */
+.page-banner {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 65px 7%;
+}
+
+.page-banner h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    color: #e3edf5;
+}
+
+.content-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* 15. Éléments de formulaire */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5df;
+    border-radius: 7px;
+    background-color: var(--white);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--turquoise);
+    box-shadow: 0 0 0 3px rgba(32, 198, 199, 0.15);
+}
+
+.error-message {
+    color: #c62828;
+    display: block;
+    font-size: 0.85rem;
+}
+
+.valid-field {
+    border: 2px solid #27864b !important;
+}
+
+.invalid-field {
+    border: 2px solid #c62828 !important;
+}
+
+/* 16. Tableaux */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+th,
+td {
+    padding: 13px;
+    border: 1px solid #d9e2ec;
+    text-align: left;
+}
+
+th {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+/* 17. Galerie */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-grid figure {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.gallery-grid figcaption {
+    padding: 12px;
+    background-color: var(--white);
+    font-weight: bold;
+}
+
+/* 18. Élément décoratif */
+.section-heading h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 4px;
+    background-color: var(--turquoise);
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+/* 19. Responsive - Tablette */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 70px 7%;
+    }
+
+    .club-grid,
+    .event-grid,
+    .benefits-grid,
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .statistics {
+        grid-template-columns: 1fr;
+    }
+
+    section:not(.hero) {
+        padding: 55px 5%;
+    }
+}
+
+/* 20. Responsive - Mobile */
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1.4rem;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 55px 6%;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        text-align: center;
+    }
+
+    .club-grid,
+    .event-grid,
+    .benefits-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 1.7rem;
+    }
+
+    .page-banner h1 {
+        font-size: 2rem;
+    }
+
+    .join-banner h2 {
+        font-size: 1.6rem;
+    }
+
+    table {
+        font-size: 0.85rem;
+    }
+}
+Rédiger
+Écrire à Projet WEB
