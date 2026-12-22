@@ -1,6 +1,377 @@
 /* ==================================
    FORMULAIRE : VALIDATION
 ================================== */
+:root {
+    --navy: #102a43;
+    --navy-light: #243f5b;
+    --turquoise: #20c6c7;
+    --white: #ffffff;
+    --light-bg: #f4f8fb;
+    --text: #526477;
+    --shadow: 0 8px 25px rgba(16, 42, 67, 0.08);
+}
+
+{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* HEADER ET NAVIGATION */
+
+.site-header {
+    background: var(--white);
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: var(--navy);
+}
+
+.logo span {
+    color: var(--turquoise);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: var(--navy);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--turquoise);
+}
+
+/* BOUTONS */
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    background: var(--turquoise);
+    color: var(--navy);
+    font-weight: bold;
+    transition: 0.3s;
+    margin: 0.4rem;
+}
+
+.btn:hover {
+    background: var(--navy);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+/* ACCUEIL */
+
+.hero {
+    min-height: 480px;
+    padding: 5rem 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    background: linear-gradient(135deg, var(--navy), var(--turquoise));
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 1rem 0;
+}
+
+.hero p {
+    max-width: 750px;
+    font-size: 1.15rem;
+    margin-bottom: 1.5rem;
+}
+
+.hero .btn {
+    background: var(--white);
+    color: var(--navy);
+}
+
+/* SECTIONS */
+
+section {
+    padding: 4rem 7%;
+}
+
+.section-title {
+    text-align: center;
+    color: var(--navy);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.section-description {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 2rem;
+}
+
+.page-banner {
+    padding: 3.5rem 7%;
+    text-align: center;
+    color: var(--white);
+    background: linear-gradient(135deg, var(--navy), var(--turquoise));
+}
+
+.page-banner h1 {
+    font-size: 2.5rem;
+}
+
+.content-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* CARTES ET CLUBS */
+
+.cards-grid,
+.clubs-grid,
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.card,
+.club-card,
+.event-card {
+    background: var(--white);
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s;
+}
+
+.card:hover,
+.club-card:hover,
+.event-card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3,
+.club-card h3,
+.event-card h3 {
+    color: var(--navy);
+    margin-bottom: 0.7rem;
+}
+
+/* STATISTIQUES */
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    background: var(--light-bg);
+    text-align: center;
+}
+
+.stat-item h3 {
+    color: var(--turquoise);
+    font-size: 2rem;
+}
+
+/* RECHERCHE ET FILTRES */
+
+.search-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.search-container input,
+.search-container select {
+    padding: 0.8rem;
+    border: 1px solid #d5dee7;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 200px;
+}
+
+/* GALERIE */
+
+.gallery-grid figure {
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+.gallery-grid figcaption {
+    padding: 1rem;
+    background: var(--white);
+    text-align: center;
+}
+
+/* TABLEAUX */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+}
+
+th,
+td {
+    padding: 1rem;
+    border: 1px solid #dce4ec;
+    text-align: left;
+}
+
+th {
+    background: var(--navy);
+    color: var(--white);
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: var(--navy);
+    color: var(--white);
+    padding: 3rem 7%;
+    text-align: center;
+}
+
+.site-footer a {
+    color: var(--turquoise);
+}
+
+.site-footer p {
+    margin: 0.5rem 0;
+}
+
+/* EFFETS ET RESPONSIVE */
+
+h2,
+h3 {
+    color: var(--navy);
+}
+
+button {
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.8rem;
+    }
+
+    .cards-grid,
+    .clubs-grid,
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section {
+        padding: 3rem 5%;
+    }
+}
+
+@media (max-width: 480px) {
+    .cards-grid,
+    .clubs-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 3rem 5%;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .page-banner h1 {
+        font-size: 1.8rem;
+    }
+}
+Rédiger
+Écrire à Projet WEB
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 .form-group {
     margin-bottom: 1.5rem;
