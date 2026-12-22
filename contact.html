@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez CampusConnect et inscrivez-vous aux clubs universitaires.">
+    <title>Contact | CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">Campus<span>Connect</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="services.html">Clubs</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="events.html">Événements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <div class="content-container">
+                <h1>Contactez-nous</h1>
+                <p>Rejoignez notre communauté et partagez vos intérêts.</p>
+            </div>
+        </section>
+
+        <section class="content-container">
+
+            <div class="section-heading">
+                <h2>Formulaire d'inscription</h2>
+                <p>Remplissez les informations suivantes pour nous contacter.</p>
+            </div>
+
+            <form id="formContact" novalidate>
+
+                <div class="form-group">
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom">
+                    <span id="erreurNom" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="prenom">Prénom :</label>
+                    <input type="text" id="prenom" name="prenom" placeholder="Votre prénom">
+                    <span id="erreurPrenom" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresse email :</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@email.com">
+                    <span id="erreurEmail" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="telephone">Téléphone :</label>
+                    <input type="tel" id="telephone" name="telephone" placeholder="8 chiffres">
+                    <span id="erreurTelephone" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="dateNaissance">Date de naissance :</label>
+                    <input type="date" id="dateNaissance" name="dateNaissance">
+                    <span id="erreurDate" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <p><strong>Genre :</strong></p>
+
+                    <label>
+                        <input type="radio" name="genre" value="Femme">
+                        Femme
+                    </label>
+
+                    <label>
+                        <input type="radio" name="genre" value="Homme">
+                        Homme
+                    </label>
+
+                    <label>
+                        <input type="radio" name="genre" value="Autre">
+                        Autre
+                    </label>
+
+                    <span id="erreurGenre" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <p><strong>Centres d'intérêt :</strong></p>
+
+                    <label>
+                        <input type="checkbox" name="interets" value="Technologie">
+                        Technologie
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interets" value="Entrepreneuriat">
+                        Entrepreneuriat
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interets" value="Culture">
+                        Culture
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interets" value="Humanitaire">
+                        Humanitaire
+                    </label>
+
+                    <span id="erreurInterets" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="club">Club souhaité :</label>
+                    <select id="club" name="club">
+                        <option value="">-- Choisir un club --</option>
+                        <option value="IEEE Student Branch">IEEE Student Branch</option>
+                        <option value="Enactus">Enactus</option>
+                        <option value="AIESEC">AIESEC</option>
+                        <option value="Croissant Rouge">Croissant Rouge</option>
+                    </select>
+                    <span id="erreurClub" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Votre message :</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message..."></textarea>
+                    <span id="erreurMessage" class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                    <button type="reset" id="boutonReset" class="btn btn-secondary">Réinitialiser</button>
+                </div>
+
+                <p id="messageSucces" class="success-message" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <section class="content-container">
+            <h2>Liste des inscriptions</h2>
+            <p>Les inscriptions validées apparaîtront dans ce tableau.</p>
+
+            <table id="tableInscriptions">
+                <thead>
+                    <tr>
+                        <th>Nom</th>
+                        <th>Prénom</th>
+                        <th>Email</th>
+                        <th>Téléphone</th>
+                        <th>Genre</th>
+                        <th>Club</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="corpsTableau">
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 CampusConnect. Tous droits réservés.</p>
+        <a href="mailto:campusconnect@example.com">Nous contacter</a>
+    </footer>
+
+</body>
+</html>
+Rédiger
+Écrire à Projet WEB
