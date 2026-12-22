@@ -43,12 +43,11 @@ Réinitialisation du formulaire.
 
 ## 6. Membres de l'équipe
 
-Nom et prénom : À compléter.
-Rôle et responsabilités : À compléter.
+Nom et prénom : AMIRA BEN AOUN , ZAYNEB HOUIMLI ET SIRINE MEFTAH
 
 
 ## 7. Lien du projet
 
-URL GitHub : À compléter après la publication du site.
+URL GitHub : https://github.com/amirabenaoun/projet_web_equipe44
 Rédiger
 Écrire à Projet WEB
