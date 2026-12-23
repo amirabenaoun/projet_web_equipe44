@@ -11,12 +11,12 @@
     --shadow: 0 8px 25px rgba(16, 42, 67, 0.08);
 }
 
-{
+/*{
 
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
+}*/
 
 html {
     scroll-behavior: smooth;
