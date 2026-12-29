@@ -490,6 +490,25 @@ Rédiger
         height: 250px;
     }
 }
+/* Alignement des options Genre */
+.form-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.form-group input[type="radio"] {
+    margin: 0;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.form-group p {
+    margin-bottom: 15px;
+}
 Rédiger
 Écrire à Projet WEB
 /* Correction des champs radio et checkbox */
